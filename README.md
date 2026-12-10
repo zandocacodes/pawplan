@@ -1,6 +1,10 @@
+![PawPlan — Saúde, despensa e gastos pet](./docs/readme-cover.png)
+
 # PawPlan
 
-Aplicativo mobile **local-first** em **React Native (Expo) + TypeScript** para organizar cuidados de saúde, ciclos de despensa e estimativa mensal de gastos de múltiplos pets (cães, gatos e outras espécies).
+Aplicativo mobile **local-first** em **React Native (Expo) + TypeScript** para organizar cuidados de saúde (incluindo procedimentos cobertos por plano de saúde), ciclos de despensa e estimativa mensal de gastos de múltiplos pets (cães, gatos e outras espécies).
+
+> 📄 **[Ler o Estudo de Caso Completo (PDF)](./docs/PawPlan-CaseStudy-Portfolio.pdf)** · 🎬 **[Ver Vídeo de Demonstração (60 fps)](./docs/PawPlan-Demo-LinkedIn.mp4)**
 
 ## Decisões de Arquitetura
 
