@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<title>PawPlan — Dossiê Completo de Portfólio, Arquitetura &amp; Produto</title>
+<style>
+  @page {
+    size: A4;
+    margin: 0;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+    color: #1C1B19;
+    background: #F5F2EB;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .page {
+    width: 210mm;
+    min-height: 297mm;
+    max-height: 297mm;
+    overflow: hidden;
+    padding: 16mm 17mm 14mm 17mm;
+    background: #F5F2EB;
+    page-break-after: always;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .page:last-child { page-break-after: auto; }
+  .page-dark {
+    background: #141916;
+    color: #F3EFE8;
+  }
+  .eyebrow {
+    font-size: 9pt;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #274939;
+    margin-bottom: 5px;
+  }
+  .page-dark .eyebrow { color: #87C2A2; }
+  h1 {
+    font-size: 31pt;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.08;
+    margin-bottom: 10px;
+  }
+  h2 {
+    font-size: 18pt;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    margin-bottom: 8px;
+  }
+  h3 {
+    font-size: 10.8pt;
+    font-weight: 700;
+    margin-bottom: 4px;
+    color: #1C1B19;
+  }
+  .page-dark h3 { color: #F3EFE8; }
+  p {
+    font-size: 9.5pt;
+    line-height: 1.52;
+    color: #4F4B45;
+  }
+  .page-dark p { color: #B9B4AC; }
+  .lead {
+    font-size: 11pt;
+    line-height: 1.52;
+    color: #66625B;
+    max-width: 158mm;
+  }
+  .page-dark .lead { color: #C6C1B8; }
+
+  .stack-gap {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+  }
+  .card {
+    background: #FFFFFF;
+    border: 1px solid #E6E1D7;
+    border-radius: 13px;
+    padding: 12px 14px;
+  }
+  .card-soft {
+    background: #E4EFE9;
+    border-radius: 13px;
+    padding: 12px 14px;
+  }
+  .card-warn {
+    background: #FBF2E4;
+    border: 1px solid #EFE0C6;
+    border-radius: 13px;
+    padding: 12px 14px;
+  }
+  .card-dark {
+    background: #1C231F;
+    border: 1px solid #2A342E;
+    border-radius: 13px;
+    padding: 12px 14px;
+  }
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .grid-3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+  }
+  .pill-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 12px;
+  }
+  .pill {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 8.4pt;
+    font-weight: 600;
+    background: #1D3026;
+    color: #87C2A2;
+  }
+  .pill-light { background: #E4EFE9; color: #274939; }
+  .pill-warn { background: #F8EAD3; color: #9B5B13; }
+  .pill-terra { background: #F8E6DF; color: #B95A3A; }
+
+  .img-frame {
+    width: 100%;
+    border-radius: 13px;
+    border: 1px solid #E6E1D7;
+    overflow: hidden;
+    background: #FFFFFF;
+  }
+  .img-frame img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .page-dark .img-frame {
+    border-color: #2B332E;
+    background: #111312;
+  }
+  .bullet-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 4px;
+  }
+  .bullet-list li {
+    font-size: 9.1pt;
+    line-height: 1.46;
+    color: #4F4B45;
+    padding-left: 13px;
+    position: relative;
+  }
+  .bullet-list li::before {
+    content: "•";
+    color: #274939;
+    font-weight: 800;
+    position: absolute;
+    left: 0;
+  }
+  .code-box {
+    font-family: "SF Mono", Menlo, Monaco, monospace;
+    font-size: 8pt;
+    line-height: 1.48;
+    background: #1A1D1B;
+    color: #E7E3DC;
+    border-radius: 12px;
+    padding: 11px 13px;
+    white-space: pre;
+  }
+  .swatch-row {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 8px;
+    margin-top: 8px;
+  }
+  .swatch {
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #E6E1D7;
+    background: #FFFFFF;
+  }
+  .swatch-box { height: 28px; width: 100%; }
+  .swatch-meta { padding: 5px 6px; font-size: 7.5pt; color: #4F4B45; line-height: 1.3; }
+  .swatch-meta strong { display: block; color: #1C1B19; font-size: 7.8pt; }
+
+  table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 1px solid #E6E1D7;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #FFFFFF;
+  }
+  th {
+    background: #ECE8DF;
+    color: #1C1B19;
+    font-size: 8.6pt;
+    font-weight: 700;
+    text-align: left;
+    padding: 8px 10px;
+    border-bottom: 1px solid #E6E1D7;
+  }
+  td {
+    font-size: 8.6pt;
+    line-height: 1.42;
+    color: #4F4B45;
+    padding: 8px 10px;
+    border-bottom: 1px solid #EFECE5;
+    vertical-align: top;
+  }
+  tr:last-child td { border-bottom: none; }
+
+  .qa-item {
+    background: #FFFFFF;
+    border: 1px solid #E6E1D7;
+    border-radius: 11px;
+    padding: 9px 13px;
+  }
+  .qa-q {
+    font-size: 9.4pt;
+    font-weight: 700;
+    color: #274939;
+    margin-bottom: 3px;
+  }
+  .qa-a {
+    font-size: 8.8pt;
+    line-height: 1.44;
+    color: #4F4B45;
+  }
+  .footer {
+    display: flex;
+    justify-content: space-between;
+    font-size: 8.2pt;
+    color: #8E887F;
+    border-top: 1px solid #E6E1D7;
+    padding-top: 7px;
+    margin-top: 8px;
+  }
+  .page-dark .footer {
+    border-top-color: #262E29;
+    color: #7A837D;
+  }
+  .metric-val {
+    font-size: 19pt;
+    font-weight: 800;
+    color: #87C2A2;
+    letter-spacing: -0.02em;
+  }
+  .metric-lbl {
+    font-size: 8.2pt;
+    color: #A6A199;
+    margin-top: 2px;
+    line-height: 1.35;
+  }
+  code {
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 8.4pt;
+    background: #ECE8DF;
+    padding: 1px 4px;
+    border-radius: 4px;
+    color: #1C1B19;
+  }
+</style>
+</head>
+<body>
+
+<!-- ==================== PAGE 1: COVER ==================== -->
+<section class="page page-dark">
+  <div class="stack-gap" style="gap: 16px;">
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+      <span class="eyebrow" style="margin:0;">Dossiê de Portfólio · Produto, UX &amp; Engenharia Mobile</span>
+      <span style="font-size:8.8pt; color:#87C2A2; font-weight:600;">React Native (Expo) · TypeScript</span>
+    </div>
+
+    <div style="margin-top: 6px;">
+      <h1>PawPlan</h1>
+      <p class="lead">
+        Um aplicativo mobile <strong>local-first</strong> para acompanhar vacinas, procedimentos de plano de saúde, ciclos de ração e estimativa mensal de gastos de múltiplos pets — nascido da rotina real com meus dois gatos, <strong>Renoi</strong> e <strong>Gilou</strong>, mas projetado para qualquer espécie.
+      </p>
+      <div class="pill-row">
+        <span class="pill">React Native + Expo Router</span>
+        <span class="pill">TypeScript Strict</span>
+        <span class="pill">Domain-Driven Layering</span>
+        <span class="pill">Zod + Jest (12 testes)</span>
+        <span class="pill">Design System Light &amp; Dark</span>
+        <span class="pill">OWASP MASVS</span>
+      </div>
+    </div>
+
+    <div class="img-frame">
+      <img src="../design/exports/04-screens-light.png" alt="PawPlan Light Mode" />
+    </div>
+
+    <div class="grid-3">
+      <div class="card-dark">
+        <div class="metric-val">3 abas</div>
+        <div class="metric-lbl">Início, Saúde e Despensa + modal de Preferências (corte consciente de escopo)</div>
+      </div>
+      <div class="card-dark">
+        <div class="metric-val">12 / 12</div>
+        <div class="metric-lbl">Testes unitários determinísticos passando no domínio puro (Jest)</div>
+      </div>
+      <div class="card-dark">
+        <div class="metric-val">0 erros</div>
+        <div class="metric-lbl">TypeScript estrito (strict + noUncheckedIndexedAccess + zero any)</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>PawPlan · Dossiê Completo de Portfólio</span>
+    <span>Página 1 de 6</span>
+  </div>
+</section>
+
+<!-- ==================== PAGE 2: STORY, UX SIMPLIFICATION & NIELSEN ==================== -->
+<section class="page">
+  <div class="stack-gap">
+    <div>
+      <div class="eyebrow">01 · Origem, Cortes de Escopo &amp; Usabilidade</div>
+      <h2>Da rotina com o Renoi e o Gilou a um fluxo realmente usável</h2>
+      <p>
+        O PawPlan nasceu de duas dores cotidianas em casa cuidando do <strong>Renoi</strong> (4,8 kg) e do <strong>Gilou</strong> (4,1 kg): perceber tarde demais que a ração estava acabando e perder a data exata de renovação da vacina V5. Ao tentar apps existentes, quase todos exigiam tanto preenchimento manual que viravam mais uma obrigação.
+      </p>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <span class="pill pill-warn" style="margin-bottom:6px;">O que estava errado na 1ª versão</span>
+        <h3>Complexidade artificial</h3>
+        <ul class="bullet-list">
+          <li><strong>4 abas redundantes:</strong> uma aba "Petshops" misturava configuração de loja online com agendamento de clínica.</li>
+          <li><strong>Ração em gramas (115 g/dia):</strong> ninguém pesa ração todo dia para manter um app atualizado.</li>
+          <li><strong>Agenda fictícia de horários:</strong> simulava reservas que clínicas de bairro resolvem direto pelo WhatsApp.</li>
+          <li><strong>Preços parecendo "ao vivo":</strong> sem deixar claro que os valores eram estimativas do tutor.</li>
+        </ul>
+      </div>
+
+      <div class="card" style="border-color:#274939;">
+        <span class="pill pill-light" style="margin-bottom:6px;">Versão final validada</span>
+        <h3>Simples, honesta e acionável</h3>
+        <ul class="bullet-list">
+          <li><strong>3 abas + Preferências:</strong> loja padrão e WhatsApp da clínica viraram um modal configurado uma única vez.</li>
+          <li><strong>Ciclo humano por dias:</strong> "Comprada há 41 dias · dura ~45 dias" + 1 toque para recomprar na loja padrão.</li>
+          <li><strong>WhatsApp com ficha pronta:</strong> envia nome, espécie, peso e vacina prontos para a clínica favorita.</li>
+          <li><strong>Plano de saúde + valores estimados:</strong> switch "Coberto pelo plano" (<code>Plano · incluso</code> ou coparticipação) e rótulos explícitos <code>est. R$</code>.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Heurísticas de Nielsen aplicadas antes e durante o desenvolvimento</h3>
+      <div class="grid-2" style="margin-top:4px;">
+        <ul class="bullet-list">
+          <li><strong>H1 · Coerência visual:</strong> no Início, todos os pets começam sem destaque fixo — deixando claro que os alertas e a estimativa mensal somam a casa toda. Tocar em um pet filtra na hora.</li>
+          <li><strong>H3 · Controle e Desfazer:</strong> reiniciar um ciclo na Despensa ou marcar vacina como feita exibe um <em>Toast</em> com <strong>Desfazer</strong> por 5 segundos.</li>
+        </ul>
+        <ul class="bullet-list">
+          <li><strong>H5 · Ciclo completo e prevenção:</strong> vacinas vencendo trazem <strong>WhatsApp</strong> + <strong>Marcar feita</strong>; se não houver telefone cadastrado, o app direciona para Preferências.</li>
+          <li><strong>H8 · Estética minimalista:</strong> hierarquia clara, respiro entre seções e estados vazios acolhedores para quem cadastra o 1º pet.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="img-frame">
+      <img src="../design/exports/05-screens-dark.png" alt="PawPlan Dark Mode" />
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>PawPlan · Produto &amp; Heurísticas de Nielsen</span>
+    <span>Página 2 de 6</span>
+  </div>
+</section>
+
+<!-- ==================== PAGE 3: DESIGN SYSTEM & TOKENS ==================== -->
+<section class="page">
+  <div class="stack-gap">
+    <div>
+      <div class="eyebrow">02 · Design System, Tipografia &amp; Acessibilidade</div>
+      <h2>Identidade calma, universal e espelhada em código</h2>
+      <p>
+        Todo o visual foi construído primeiro no <strong>FigCraft</strong> (<code>PawPlan-DesignSystem.figcraft</code>) com tokens DTCG exportados (<code>PawPlan-Tokens.dtcg.json</code>) e espelhados diretamente em <code>src/theme/tokens.ts</code> — garantindo consistência entre design e React Native.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Paleta Semântica (Warm Linen Editorial · Light &amp; Dark)</h3>
+      <div class="swatch-row">
+        <div class="swatch"><div class="swatch-box" style="background:#F5F2EB;"></div><div class="swatch-meta"><strong>Canvas Light</strong>#F5F2EB</div></div>
+        <div class="swatch"><div class="swatch-box" style="background:#274939;"></div><div class="swatch-meta"><strong>Brand Light</strong>#274939</div></div>
+        <div class="swatch"><div class="swatch-box" style="background:#B95A3A;"></div><div class="swatch-meta"><strong>Terracotta</strong>#B95A3A</div></div>
+        <div class="swatch"><div class="swatch-box" style="background:#111312;"></div><div class="swatch-meta"><strong>Canvas Dark</strong>#111312</div></div>
+        <div class="swatch"><div class="swatch-box" style="background:#87C2A2;"></div><div class="swatch-meta"><strong>Brand Dark</strong>#87C2A2</div></div>
+        <div class="swatch"><div class="swatch-box" style="background:#E5A952;"></div><div class="swatch-meta"><strong>Warn Amber</strong>#E5A952</div></div>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>Evolução tipográfica e identidade</h3>
+        <ul class="bullet-list">
+          <li><strong>De New York para SF Pro:</strong> inicialmente os títulos usavam a serifada Apple New York; na revisão visual troquei para <strong>SF Pro Display / Text</strong>, deixando a leitura mais limpa e híbrida (iOS e Android).</li>
+          <li><strong>Marca universal multiespécie:</strong> o ícone do app é uma patinha neutra que atende cães, gatos e outros pets — Renoi e Gilou aparecem apenas como exemplos de pets cadastrados.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Toques nativos &amp; Acessibilidade</h3>
+        <ul class="bullet-list">
+          <li><strong>Safe Area corrigida:</strong> ajuste do respiro superior para não colidir com a barra de status no celular.</li>
+          <li><strong>Modal estilo iOS:</strong> barra <code>Cancelar | Preferências | Salvar</code> no topo em vez de botão pesado no rodapé.</li>
+          <li><strong>Áreas de toque:</strong> botões principais com 40–44pt e <code>hitSlop</code> de 44×44pt em links compactos (<code>Repor ↗</code>, <code>Agendar no WhatsApp ↗</code>).</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="img-frame">
+      <img src="../design/exports/03-components.png" alt="Component Library" />
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>PawPlan · Design System &amp; Acessibilidade</span>
+    <span>Página 3 de 6</span>
+  </div>
+</section>
+
+<!-- ==================== PAGE 4: ARCHITECTURE, SECURITY & DEBUGGING ==================== -->
+<section class="page">
+  <div class="stack-gap">
+    <div>
+      <div class="eyebrow">03 · Engenharia de Software, Arquitetura &amp; Segurança</div>
+      <h2>Fundamentos sólidos — longe de "vibe coding"</h2>
+      <p>
+        O projeto separa explicitamente regras de negócio, persistência, tema e interface. Qualquer regra crítica pode ser lida, testada e evoluída sem depender de componentes React.
+      </p>
+    </div>
+
+    <div class="code-box">PawPlan/
+├── app/                      # Rotas enxutas com Expo Router (3 abas + modal Preferências)
+├── src/
+│   ├── domain/               # Regras puras em TypeScript (0 dependência de React)
+│   │   ├── types.ts          # Modelos de domínio + schemas Zod (Pet, Care, Pantry, Prefs)
+│   │   ├── calculations.ts   # Ciclos em dias, alertas, plano de saúde, rateio de gastos
+│   │   ├── links.ts          # WhatsApp sanitizado + allowlist HTTPS de lojas
+│   │   └── __tests__/        # 12 testes unitários determinísticos (Jest)
+│   ├── data/                 # Repositório local-first (Zod safeParse) + Contexto + Undo
+│   ├── theme/                # Tokens tipados Light &amp; Dark (espelho do DTCG)
+│   └── components/           # ProgressRing SVG, PetCard, StatusPill, SheetModal, UndoToast
+├── design/                   # PawPlan-DesignSystem.figcraft + PawPlan-Tokens.dtcg.json
+└── docs/                     # Dossiê PDF, roteiros LinkedIn/Medium e vídeo de demo</div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>Boas práticas de código aplicadas</h3>
+        <ul class="bullet-list">
+          <li><strong>Funções determinísticas:</strong> <code>getPantryCycleStatus</code> e <code>buildUpcomingList</code> recebem <code>now: Date</code> por parâmetro — testes nunca falham por virada de dia.</li>
+          <li><strong>TypeScript rigoroso:</strong> <code>strict: true</code>, <code>noUncheckedIndexedAccess: true</code> e zero <code>any</code>.</li>
+          <li><strong>Rateio justo de gastos:</strong> na visão geral soma o total da casa; ao filtrar por 1 pet, divide itens compartilhados proporcionalmente e mantém vacinas 100% no pet dono.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Segurança &amp; Privacidade (OWASP MASVS)</h3>
+        <ul class="bullet-list">
+          <li><strong>Zero segredos no cliente:</strong> operação 100% offline/local-first.</li>
+          <li><strong>Validação na fronteira:</strong> <code>AppStateSnapshotSchema.safeParse()</code> protege contra dados corrompidos no storage.</li>
+          <li><strong>Links externos seguros:</strong> validação estrita de protocolo <code>https://</code>, sanitização de dígitos no WhatsApp e allowlist fixa de lojas.</li>
+          <li><strong>Privacy Manifest iOS:</strong> configurado em <code>app.json</code> com <code>NSPrivacyTracking: false</code> e zero logs de PII.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card-soft">
+      <h3 style="color:#274939;">Dificuldades reais de engenharia enfrentadas e resolvidas</h3>
+      <ul class="bullet-list" style="margin-top:4px;">
+        <li style="color:#1C1B19;"><strong>Crash ESM vs. CommonJS no Expo Router:</strong> ao abrir o modal <em>Preferências</em> no Expo Web, ocorreu <code>TypeError: queryString.stringify is not a function</code>. Analisando o stack trace, identifiquei que o npm instalou <code>query-string@9</code> (ESM puro), enquanto o <code>expo-router</code> exigia a API CommonJS da <code>7.1.3</code>. Fixar <code>query-string@7.1.3</code> e limpar o cache do Metro resolveu em definitivo.</li>
+        <li style="color:#1C1B19;"><strong>Restrição de hardware para testes (iPhone 6s / iOS 15.8):</strong> como o Expo Go atual exige iOS mais recente, configurei o projeto para rodar em viewport mobile no <strong>Expo Web</strong> sem perder compatibilidade nativa iOS/Android.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>PawPlan · Arquitetura, Testes &amp; Segurança</span>
+    <span>Página 4 de 6</span>
+  </div>
+</section>
+
+<!-- ==================== PAGE 5: LIMITATIONS & PRODUCTION ROADMAP ==================== -->
+<section class="page">
+  <div class="stack-gap">
+    <div>
+      <div class="eyebrow">04 · Limitações Conhecidas &amp; Visão de Produção</div>
+      <h2>Transparência técnica: o que é MVP hoje e como evoluir</h2>
+      <p>
+        Conhecer os limites do próprio projeto é tão importante quanto construí-lo. Abaixo estão as limitações intencionais desta versão local-first e o caminho técnico correto para cada uma em ambiente de produção.
+      </p>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th style="width:24%;">Área</th>
+          <th style="width:36%;">Limitação atual (MVP)</th>
+          <th style="width:40%;">Como evoluir em produção</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Preços de ração e insumos</strong></td>
+          <td>Valores são <strong>estimados manualmente</strong> pelo tutor (evitando scraping frágil, já que Petlove, Petz e Cobasi não oferecem API pública de preços).</td>
+          <td>Backend / Edge Function integrado à API oficial do catálogo ou programa de parceiros, com cache de preços e deep link direto para o carrinho.</td>
+        </tr>
+        <tr>
+          <td><strong>Planos de saúde pet</strong></td>
+          <td>Cobertura marcada manualmente (<code>Plano · incluso</code> ou valor de coparticipação), sem consulta automática de carência ou limite anual.</td>
+          <td>Integração autenticada com a operadora (ex.: Petlove Saúde) via backend para consultar cobertura real, carências e clínicas credenciadas.</td>
+        </tr>
+        <tr>
+          <td><strong>Persistência e backup</strong></td>
+          <td>Dados ficam apenas no dispositivo (AsyncStorage / localStorage), sem sincronização entre celular e tablet ou entre tutores da mesma casa.</td>
+          <td>A camada <code>PawPlanRepository</code> já está isolada — plugar Supabase/API com autenticação OAuth PKCE e políticas RLS (<code>auth.uid()</code>) sem alterar telas nem domínio.</td>
+        </tr>
+        <tr>
+          <td><strong>Lembretes e notificações</strong></td>
+          <td>Alertas de 5 e 7 dias aparecem visualmente no app, mas ainda não disparam push notifications em segundo plano.</td>
+          <td>Agendamento local com <code>expo-notifications</code> disparado sempre que um ciclo de despensa ou cuidado de saúde for criado ou reiniciado.</td>
+        </tr>
+        <tr>
+          <td><strong>Cobertura de testes</strong></td>
+          <td>12 testes unitários cobrindo 100% das regras críticas do domínio (<code>calculations</code> e <code>links</code>), mas ainda sem testes automatizados de UI.</td>
+          <td>Adicionar testes de fluxo com React Native Testing Library e pipeline de CI no GitHub Actions rodando <code>typecheck</code> + <code>test</code> em cada PR.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="card-warn">
+      <h3 style="color:#9B5B13;">Por que isso importa para empresas como Petlove, Petz e Cobasi?</h3>
+      <p style="color:#4F4B45; margin-top:3px;">
+        O PawPlan conecta diretamente as três alavancas de retenção do mercado pet: <strong>previsibilidade de recompra recorrente</strong> (ciclo de ração + alerta considerando o prazo de frete), <strong>adesão a cuidados preventivos e planos de saúde</strong> (vacinas/exames com <code>Plano · incluso</code>) e <strong>redução de fricção</strong> na hora de comprar ou agendar.
+      </p>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>PawPlan · Limitações &amp; Roadmap de Produção</span>
+    <span>Página 5 de 6</span>
+  </div>
+</section>
+
+<!-- ==================== PAGE 6: INTERVIEW PLAYBOOK ==================== -->
+<section class="page">
+  <div class="stack-gap" style="gap: 9px;">
+    <div>
+      <div class="eyebrow">05 · Guia de Entrevista (Roteiro Rápido)</div>
+      <h2>Como defender cada decisão em entrevistas técnicas</h2>
+      <p>
+        Respostas curtas, honestas e diretas para as perguntas mais comuns de Tech Leads, PMs e recrutadores.
+      </p>
+    </div>
+
+    <div class="qa-item">
+      <div class="qa-q">1. "Os preços das lojas vêm de alguma API?"</div>
+      <div class="qa-a">
+        "Não — deixei explícito na interface que são <strong>valores estimados</strong> informados pelo tutor. Petlove, Petz e Cobasi não possuem API pública de preços e fazer scraping direto no app seria frágil e contra boas práticas. Em produção, isso entraria via backend com cache conectado ao catálogo oficial da loja."
+      </div>
+    </div>
+
+    <div class="qa-item">
+      <div class="qa-q">2. "Como você tratou pets que têm plano de saúde?"</div>
+      <div class="qa-a">
+        "Integrar com operadoras exige API privada, então resolvi de forma simples e útil: no cadastro de Saúde existe o switch <em>Coberto pelo plano de saúde</em>. Quando ativado, o procedimento aparece como <code>Plano · incluso</code> (ou registra só a coparticipação) e não distorce a estimativa mensal."
+      </div>
+    </div>
+
+    <div class="qa-item">
+      <div class="qa-q">3. "Você usou IA nesse projeto? O que é domínio seu?"</div>
+      <div class="qa-a">
+        "Usei IA como copiloto para acelerar, mas toda a condução de produto, cortes de escopo, arquitetura e qualidade foi minha: simplifiquei de 4 para 3 abas quando percebi que estava confuso, defini a separação de domínio puro em TypeScript strict com Zod, revisei usabilidade com Heurísticas de Nielsen e validei com 12 testes unitários e testes manuais."
+      </div>
+    </div>
+
+    <div class="qa-item">
+      <div class="qa-q">4. "Por que separar <code>src/domain/</code> e escolher arquitetura local-first?"</div>
+      <div class="qa-a">
+        "Um app de rotina precisa funcionar instantaneamente offline. Isolando as regras puras em <code>src/domain/</code> e a persistência atrás de <code>PawPlanRepository</code>, consigo testar toda a lógica sem depender de React e trocar o storage local por uma API/Supabase no futuro mexendo apenas em <code>src/data/</code>."
+      </div>
+    </div>
+
+    <div class="qa-item">
+      <div class="qa-q">5. "Qual foi o erro técnico mais interessante que você depurou?"</div>
+      <div class="qa-a">
+        "Um crash de bundling no Expo Web ao abrir o modal de Preferências (<code>queryString.stringify is not a function</code>). Rastreando o stack trace no <code>expo-router</code>, identifiquei o conflito entre <code>query-string@9</code> (ESM) e a expectativa CommonJS da <code>7.1.3</code>, fixei a dependência e limpei o cache do Metro."
+      </div>
+    </div>
+
+    <div class="qa-item">
+      <div class="qa-q">6. "Como funciona o cálculo de gastos gerais vs. por pet?"</div>
+      <div class="qa-a">
+        "Em <code>calculateMonthlySpend</code>, cada item da despensa é normalizado para 30 dias pelo seu ciclo. Na visão geral somamos o valor integral; ao filtrar por um único pet, itens compartilhados (como a ração do Renoi e do Gilou) são rateados proporcionalmente, enquanto vacinas e tosas entram 100% no pet dono do registro."
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>PawPlan · Guia de Entrevista Técnica</span>
+    <span>Página 6 de 6</span>
+  </div>
+</section>
+
+</body>
+</html>

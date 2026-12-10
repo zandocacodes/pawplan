@@ -1,0 +1,1431 @@
+{
+  "Primitives": {
+    "linen": {
+      "0": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "hex": "#ffffff"
+        },
+        "$description": "Pure paper white card surface"
+      },
+      "50": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.980392,
+            0.972549,
+            0.956863
+          ],
+          "hex": "#faf8f4"
+        },
+        "$description": "Warm cream elevated tab bar surface"
+      },
+      "100": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.960784,
+            0.94902,
+            0.921569
+          ],
+          "hex": "#f5f2eb"
+        },
+        "$description": "Warm linen editorial canvas"
+      },
+      "200": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.92549,
+            0.909804,
+            0.87451
+          ],
+          "hex": "#ece8df"
+        },
+        "$description": "Soft stone subtle track, segment & chip"
+      },
+      "300": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.901961,
+            0.882353,
+            0.843137
+          ],
+          "hex": "#e6e1d7"
+        },
+        "$description": "Hairline divider & subtle card border"
+      },
+      "400": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.831373,
+            0.807843,
+            0.760784
+          ],
+          "hex": "#d4cec2"
+        },
+        "$description": "Strong tactile border"
+      }
+    },
+    "obsidian": {
+      "950": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.066667,
+            0.07451,
+            0.070588
+          ],
+          "hex": "#111312"
+        },
+        "$description": "Warm obsidian editorial canvas (Dark)"
+      },
+      "900": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.101961,
+            0.113725,
+            0.105882
+          ],
+          "hex": "#1a1d1b"
+        },
+        "$description": "Matte obsidian card surface"
+      },
+      "850": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.14902,
+            0.164706,
+            0.152941
+          ],
+          "hex": "#262a27"
+        },
+        "$description": "Dark subtle track & unselected slot"
+      },
+      "800": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.156863,
+            0.172549,
+            0.160784
+          ],
+          "hex": "#282c29"
+        },
+        "$description": "Dark hairline divider & card border"
+      },
+      "750": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2,
+            0.219608,
+            0.203922
+          ],
+          "hex": "#333834"
+        },
+        "$description": "Dark elevated active segment surface"
+      },
+      "700": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.227451,
+            0.25098,
+            0.235294
+          ],
+          "hex": "#3a403c"
+        },
+        "$description": "Dark strong border"
+      }
+    },
+    "espresso": {
+      "900": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.109804,
+            0.105882,
+            0.098039
+          ],
+          "hex": "#1c1b19"
+        },
+        "$description": "Deep charcoal-espresso primary ink"
+      },
+      "600": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.4,
+            0.384314,
+            0.356863
+          ],
+          "hex": "#66625b"
+        },
+        "$description": "Warm taupe secondary ink"
+      },
+      "400": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.556863,
+            0.533333,
+            0.498039
+          ],
+          "hex": "#8e887f"
+        },
+        "$description": "Muted warm stone tertiary ink"
+      }
+    },
+    "alabaster": {
+      "100": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.952941,
+            0.937255,
+            0.909804
+          ],
+          "hex": "#f3efe8"
+        },
+        "$description": "Warm alabaster dark-mode ink"
+      },
+      "400": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.65098,
+            0.631373,
+            0.6
+          ],
+          "hex": "#a6a199"
+        },
+        "$description": "Dark mode secondary ink"
+      },
+      "600": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.478431,
+            0.458824,
+            0.431373
+          ],
+          "hex": "#7a756e"
+        },
+        "$description": "Dark mode tertiary ink"
+      }
+    },
+    "forest": {
+      "700": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.152941,
+            0.286275,
+            0.223529
+          ],
+          "hex": "#274939"
+        },
+        "$description": "Deep botanical forest green (Light)"
+      },
+      "300": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.529412,
+            0.760784,
+            0.635294
+          ],
+          "hex": "#87c2a2"
+        },
+        "$description": "Luminous mint-sage accent (Dark)"
+      },
+      "100": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.894118,
+            0.937255,
+            0.913725
+          ],
+          "hex": "#e4efe9"
+        },
+        "$description": "Soft sage pill, button & active highlight"
+      },
+      "900": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.113725,
+            0.188235,
+            0.14902
+          ],
+          "hex": "#1d3026"
+        },
+        "$description": "Deep forest soft container (Dark)"
+      }
+    },
+    "terracotta": {
+      "600": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.72549,
+            0.352941,
+            0.227451
+          ],
+          "hex": "#b95a3a"
+        },
+        "$description": "Burnt terracotta accent & urgency cue (Light)"
+      },
+      "400": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.901961,
+            0.533333,
+            0.407843
+          ],
+          "hex": "#e68868"
+        },
+        "$description": "Warm coral-terracotta accent (Dark)"
+      },
+      "50": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.972549,
+            0.901961,
+            0.87451
+          ],
+          "hex": "#f8e6df"
+        },
+        "$description": "Soft terracotta pill & medallion tint"
+      },
+      "900": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.219608,
+            0.133333,
+            0.105882
+          ],
+          "hex": "#38221b"
+        },
+        "$description": "Dark terracotta container"
+      }
+    },
+    "amber": {
+      "700": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.607843,
+            0.356863,
+            0.07451
+          ],
+          "hex": "#9b5b13"
+        },
+        "$description": "Warm amber-ochre warning foreground (Light)"
+      },
+      "400": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.898039,
+            0.662745,
+            0.321569
+          ],
+          "hex": "#e5a952"
+        },
+        "$description": "Warm amber warning foreground (Dark)"
+      },
+      "50": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.972549,
+            0.917647,
+            0.827451
+          ],
+          "hex": "#f8ead3"
+        },
+        "$description": "Warm amber soft pill & medallion tint"
+      },
+      "900": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.211765,
+            0.156863,
+            0.082353
+          ],
+          "hex": "#362815"
+        },
+        "$description": "Dark amber container"
+      }
+    },
+    "crimson": {
+      "700": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.701961,
+            0.227451,
+            0.227451
+          ],
+          "hex": "#b33a3a"
+        },
+        "$description": "Muted editorial crimson (Light)"
+      },
+      "400": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.890196,
+            0.435294,
+            0.435294
+          ],
+          "hex": "#e36f6f"
+        },
+        "$description": "Muted crimson (Dark)"
+      },
+      "50": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.984314,
+            0.921569,
+            0.921569
+          ],
+          "hex": "#fbebeb"
+        },
+        "$description": "Soft crimson tint"
+      },
+      "900": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.180392,
+            0.098039,
+            0.098039
+          ],
+          "hex": "#2e1919"
+        },
+        "$description": "Dark crimson container"
+      }
+    }
+  },
+  "Theme": {
+    "$extensions": {
+      "ai.storyteller.figcraft": {
+        "modes": [
+          "Light",
+          "Dark"
+        ]
+      }
+    },
+    "bg": {
+      "canvas": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.960784,
+            0.94902,
+            0.921569
+          ],
+          "hex": "#f5f2eb"
+        },
+        "$description": "Warm linen / warm obsidian screen backdrop",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "modes": {
+              "Light": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.960784,
+                  0.94902,
+                  0.921569
+                ],
+                "hex": "#f5f2eb"
+              },
+              "Dark": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.066667,
+                  0.07451,
+                  0.070588
+                ],
+                "hex": "#111312"
+              }
+            }
+          }
+        }
+      },
+      "surface": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "hex": "#ffffff"
+        },
+        "$description": "Clean grouped list & card surface",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "modes": {
+              "Light": {
+                "colorSpace": "srgb",
+                "components": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "hex": "#ffffff"
+              },
+              "Dark": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.101961,
+                  0.113725,
+                  0.105882
+                ],
+                "hex": "#1a1d1b"
+              }
+            }
+          }
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.92549,
+            0.909804,
+            0.87451
+          ],
+          "hex": "#ece8df"
+        },
+        "$description": "Progress tracks, segment tracks & unselected slots",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "modes": {
+              "Light": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.92549,
+                  0.909804,
+                  0.87451
+                ],
+                "hex": "#ece8df"
+              },
+              "Dark": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.14902,
+                  0.164706,
+                  0.152941
+                ],
+                "hex": "#262a27"
+              }
+            }
+          }
+        }
+      },
+      "segment": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "hex": "#ffffff"
+        },
+        "$description": "Active segmented control thumb surface",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "modes": {
+              "Light": {
+                "colorSpace": "srgb",
+                "components": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "hex": "#ffffff"
+              },
+              "Dark": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.2,
+                  0.219608,
+                  0.203922
+                ],
+                "hex": "#333834"
+              }
+            }
+          }
+        }
+      },
+      "elevated": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.980392,
+            0.972549,
+            0.956863
+          ],
+          "hex": "#faf8f4"
+        },
+        "$description": "Anchored bottom tab bar & modal header",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "modes": {
+              "Light": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.980392,
+                  0.972549,
+                  0.956863
+                ],
+                "hex": "#faf8f4"
+              },
+              "Dark": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.082353,
+                  0.094118,
+                  0.086275
+                ],
+                "hex": "#151816"
+              }
+            }
+          }
+        }
+      }
+    },
+    "text": {
+      "primary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.109804,
+            0.105882,
+            0.098039
+          ],
+          "hex": "#1c1b19"
+        },
+        "$description": "Espresso / Alabaster primary editorial ink",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "modes": {
+              "Light": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.109804,
+                  0.105882,
+                  0.098039
+                ],
+                "hex": "#1c1b19"
+              },
+              "Dark": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.952941,
+                  0.937255,
+                  0.909804
+                ],
+                "hex": "#f3efe8"
+              }
+            }
+          }
+        }
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.4,
+            0.384314,
+            0.356863
+          ],
+          "hex": "#66625b"
+        },
+        "$description": "Warm taupe metadata & subtitles",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "modes": {
+              "Light": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.4,
+                  0.384314,
+                  0.356863
+                ],
+                "hex": "#66625b"
+              },
+              "Dark": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.65098,
+                  0.631373,
+                  0.6
+                ],
+                "hex": "#a6a199"
+              }
+            }
+          }
+        }
+      },
+      "tertiary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.556863,
+            0.533333,
+            0.498039
+          ],
+          "hex": "#8e887f"
+        },
+        "$description": "Muted dates, eyebrows & helper captions",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "modes": {
+              "Light": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.556863,
+                  0.533333,
+                  0.498039
+                ],
+                "hex": "#8e887f"
+              },
+              "Dark": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.478431,
+                  0.458824,
+                  0.431373
+                ],
+                "hex": "#7a756e"
+              }
+            }
+          }
+        }
+      },
+      "on-brand": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "hex": "#ffffff"
+        },
+        "$description": "High-contrast label inside filled primary CTA",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "modes": {
+              "Light": {
+                "colorSpace": "srgb",
+                "components": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "hex": "#ffffff"
+              },
+              "Dark": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.062745,
+                  0.12549,
+                  0.094118
+                ],
+                "hex": "#102018"
+              }
+            }
+          }
+        }
+      }
+    },
+    "brand": {
+      "primary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.152941,
+            0.286275,
+            0.223529
+          ],
+          "hex": "#274939"
+        },
+        "$description": "Primary botanical forest / mint-sage action & active tab",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "modes": {
+              "Light": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.152941,
+                  0.286275,
+                  0.223529
+                ],
+                "hex": "#274939"
+              },
+              "Dark": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.529412,
+                  0.760784,
+                  0.635294
+                ],
+                "hex": "#87c2a2"
+              }
+            }
+          }
+        }
+      },
+      "soft": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.894118,
+            0.937255,
+            0.913725
+          ],
+          "hex": "#e4efe9"
+        },
+        "$description": "Soft sage highlight, button, selected radio & tip surface",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "modes": {
+              "Light": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.894118,
+                  0.937255,
+                  0.913725
+                ],
+                "hex": "#e4efe9"
+              },
+              "Dark": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.113725,
+                  0.188235,
+                  0.14902
+                ],
+                "hex": "#1d3026"
+              }
+            }
+          }
+        }
+      }
+    },
+    "commerce": {
+      "accent": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.72549,
+            0.352941,
+            0.227451
+          ],
+          "hex": "#b95a3a"
+        },
+        "$description": "Terracotta urgency ring, ration badge & spend bar",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "modes": {
+              "Light": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.72549,
+                  0.352941,
+                  0.227451
+                ],
+                "hex": "#b95a3a"
+              },
+              "Dark": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.901961,
+                  0.533333,
+                  0.407843
+                ],
+                "hex": "#e68868"
+              }
+            }
+          }
+        }
+      },
+      "soft": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.972549,
+            0.901961,
+            0.87451
+          ],
+          "hex": "#f8e6df"
+        },
+        "$description": "Soft terracotta pill & medallion tint",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "modes": {
+              "Light": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.972549,
+                  0.901961,
+                  0.87451
+                ],
+                "hex": "#f8e6df"
+              },
+              "Dark": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.219608,
+                  0.133333,
+                  0.105882
+                ],
+                "hex": "#38221b"
+              }
+            }
+          }
+        }
+      }
+    },
+    "status": {
+      "ok-fg": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.152941,
+            0.341176,
+            0.25098
+          ],
+          "hex": "#275740"
+        },
+        "$description": "Up-to-date status icon & text",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "modes": {
+              "Light": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.152941,
+                  0.341176,
+                  0.25098
+                ],
+                "hex": "#275740"
+              },
+              "Dark": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.529412,
+                  0.760784,
+                  0.635294
+                ],
+                "hex": "#87c2a2"
+              }
+            }
+          }
+        }
+      },
+      "ok-bg": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.894118,
+            0.937255,
+            0.913725
+          ],
+          "hex": "#e4efe9"
+        },
+        "$description": "Up-to-date soft pill & medallion container",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "modes": {
+              "Light": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.894118,
+                  0.937255,
+                  0.913725
+                ],
+                "hex": "#e4efe9"
+              },
+              "Dark": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.113725,
+                  0.188235,
+                  0.14902
+                ],
+                "hex": "#1d3026"
+              }
+            }
+          }
+        }
+      },
+      "warn-fg": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.607843,
+            0.356863,
+            0.07451
+          ],
+          "hex": "#9b5b13"
+        },
+        "$description": "Due soon / amber warning icon, text & progress bar",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "modes": {
+              "Light": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.607843,
+                  0.356863,
+                  0.07451
+                ],
+                "hex": "#9b5b13"
+              },
+              "Dark": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.898039,
+                  0.662745,
+                  0.321569
+                ],
+                "hex": "#e5a952"
+              }
+            }
+          }
+        }
+      },
+      "warn-bg": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.972549,
+            0.917647,
+            0.827451
+          ],
+          "hex": "#f8ead3"
+        },
+        "$description": "Warning soft pill & medallion container",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "modes": {
+              "Light": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.972549,
+                  0.917647,
+                  0.827451
+                ],
+                "hex": "#f8ead3"
+              },
+              "Dark": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.211765,
+                  0.156863,
+                  0.082353
+                ],
+                "hex": "#362815"
+              }
+            }
+          }
+        }
+      },
+      "danger-fg": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.701961,
+            0.227451,
+            0.227451
+          ],
+          "hex": "#b33a3a"
+        },
+        "$description": "Overdue care / out-of-stock foreground",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "modes": {
+              "Light": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.701961,
+                  0.227451,
+                  0.227451
+                ],
+                "hex": "#b33a3a"
+              },
+              "Dark": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.890196,
+                  0.435294,
+                  0.435294
+                ],
+                "hex": "#e36f6f"
+              }
+            }
+          }
+        }
+      },
+      "danger-bg": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.984314,
+            0.921569,
+            0.921569
+          ],
+          "hex": "#fbebeb"
+        },
+        "$description": "Critical soft container",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "modes": {
+              "Light": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.984314,
+                  0.921569,
+                  0.921569
+                ],
+                "hex": "#fbebeb"
+              },
+              "Dark": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.180392,
+                  0.098039,
+                  0.098039
+                ],
+                "hex": "#2e1919"
+              }
+            }
+          }
+        }
+      }
+    },
+    "border": {
+      "subtle": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.901961,
+            0.882353,
+            0.843137
+          ],
+          "hex": "#e6e1d7"
+        },
+        "$description": "0.75px hairline list dividers & card borders",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "modes": {
+              "Light": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.901961,
+                  0.882353,
+                  0.843137
+                ],
+                "hex": "#e6e1d7"
+              },
+              "Dark": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.156863,
+                  0.172549,
+                  0.160784
+                ],
+                "hex": "#282c29"
+              }
+            }
+          }
+        }
+      },
+      "strong": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.831373,
+            0.807843,
+            0.760784
+          ],
+          "hex": "#d4cec2"
+        },
+        "$description": "Strong outline border & inactive radio stroke",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "modes": {
+              "Light": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.831373,
+                  0.807843,
+                  0.760784
+                ],
+                "hex": "#d4cec2"
+              },
+              "Dark": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.227451,
+                  0.25098,
+                  0.235294
+                ],
+                "hex": "#3a403c"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "Metrics": {
+    "$extensions": {
+      "ai.storyteller.figcraft": {
+        "modes": [
+          "iOS",
+          "Android"
+        ]
+      }
+    },
+    "control": {
+      "height-primary": {
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 46.0
+        },
+        "$description": "Primary CTA touch height",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "modes": {
+              "iOS": {
+                "unit": "px",
+                "value": 46.0
+              },
+              "Android": {
+                "unit": "px",
+                "value": 48.0
+              }
+            }
+          }
+        }
+      },
+      "height-compact": {
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 36.0
+        },
+        "$description": "Inline slot & filter chip height",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "modes": {
+              "iOS": {
+                "unit": "px",
+                "value": 36.0
+              },
+              "Android": {
+                "unit": "px",
+                "value": 36.0
+              }
+            }
+          }
+        }
+      }
+    },
+    "radius": {
+      "card": {
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 20.0
+        },
+        "$description": "Grouped list section corner radius",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "modes": {
+              "iOS": {
+                "unit": "px",
+                "value": 20.0
+              },
+              "Android": {
+                "unit": "px",
+                "value": 16.0
+              }
+            }
+          }
+        }
+      },
+      "control": {
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 14.0
+        },
+        "$description": "Button & slot corner radius",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "modes": {
+              "iOS": {
+                "unit": "px",
+                "value": 14.0
+              },
+              "Android": {
+                "unit": "px",
+                "value": 12.0
+              }
+            }
+          }
+        }
+      },
+      "pill": {
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 999.0
+        },
+        "$description": "Status pill & circular button radius",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "modes": {
+              "iOS": {
+                "unit": "px",
+                "value": 999.0
+              },
+              "Android": {
+                "unit": "px",
+                "value": 999.0
+              }
+            }
+          }
+        }
+      }
+    },
+    "space": {
+      "screen-padding": {
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 20.0
+        },
+        "$description": "Horizontal editorial gutter",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "modes": {
+              "iOS": {
+                "unit": "px",
+                "value": 20.0
+              },
+              "Android": {
+                "unit": "px",
+                "value": 16.0
+              }
+            }
+          }
+        }
+      },
+      "section-gap": {
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 18.0
+        },
+        "$description": "Vertical breathing room between groups",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "modes": {
+              "iOS": {
+                "unit": "px",
+                "value": 18.0
+              },
+              "Android": {
+                "unit": "px",
+                "value": 16.0
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
